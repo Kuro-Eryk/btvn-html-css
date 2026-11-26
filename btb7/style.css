@@ -1,0 +1,36 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+    background-color: black;
+}
+.gallery{
+    grid-template-columns: 1fr;
+    display: grid;
+    gap:16px;
+    background-color: green;
+    justify-content: center;
+    height: 100vh;
+}
+
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    border-radius: 16px;
+    text-align: center;
+}
+@media (min-width: 960px) {
+    .gallery{
+        grid-template-columns: repeat(2, 1fr);
+        height:100vh;
+    }
+}
+
+@media (min-width: 1440px) {
+    .gallery{
+        grid-template-columns: repeat(3, 1fr);
+        height:100vh;
+    }
+}
